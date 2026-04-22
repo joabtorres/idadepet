@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Idade do seu PET</string>
+
+    <!-- Botões -->
+    <string name="btn_dog">CÃO</string>
+    <string name="btn_cat">GATO</string>
+    <string name="btn_rabbit">COELHO</string>
+
+    <string name="btn_calculate">CALCULAR IDADE</string>
+
+    <!-- Textos -->
+    <string name="dog_description">
+        Um cachorro é mais que um animal de estimação, é um amigo leal que transforma qualquer dia comum em momentos de amor incondicional e alegria verdadeira.
+    </string>
+
+    <string name="cat_description">
+        Um gato é um companheiro independente e misterioso, que encanta com sua elegância e ensina que o amor pode ser silencioso, mas profundamente fiel.
+    </string>
+
+    <string name="rabbit_description">
+        Um coelho é uma pequena explosão de doçura e leveza, que com seu jeito curioso e olhar tranquilo, traz paz e alegria para o coração
+    </string>
+
+    <string name="input_dog">Informe a idade em anos caninos:</string>
+    <string name="input_cat">Informe a idade em anos felinos:</string>
+    <string name="input_rabbit">Informe a idade em anos leporídeos:</string>
+
+    <!-- ===================== -->
+    <!-- 🐶 CACHORRO -->
+    <!-- ===================== -->
+
+    <string name="dog_age_1">
+        "Descobrindo que os chinelos dos humanos são os brinquedos mais deliciosos!"
+    </string>
+
+    <string name="dog_age_2_10">
+        "Cheio de energia! Se eu parar, é só para carregar mais pilhas!"
+    </string>
+
+    <string name="dog_age_11_17">
+        "Me deixe em paz, humano! Você não entende o meu estilo rebelde."
+    </string>
+
+    <string name="dog_age_18_40">
+        "Agora sou um pet maduro... Só corro atrás do rabo quando ninguém está olhando."
+    </string>
+
+    <string name="dog_age_41_59">
+        "Posso não correr atrás da bola como antes, mas ainda sei onde ela está!"
+    </string>
+
+    <string name="dog_age_60_plus">
+        "Se está no meu caminho, é meu. E se não estiver... é meu também, só que mais devagar."
+    </string>
+
+
+    <!-- ===================== -->
+    <!-- 🐱 GATO -->
+    <!-- ===================== -->
+
+    <string name="cat_age_1">
+        "Pequeno, fofo e já planejando dominar a casa inteira!"
+    </string>
+
+    <string name="cat_age_2_10">
+        "Energia para correr às 3 da manhã e derrubar tudo da mesa!"
+    </string>
+
+    <string name="cat_age_11_17">
+        "Você me chama... eu ignoro. É sobre isso."
+    </string>
+
+    <string name="cat_age_18_40">
+        "Agora sou elegante... mas ainda derrubo coisas só porque posso."
+    </string>
+
+    <string name="cat_age_41_59">
+        "Durmo 18 horas por dia... e ainda acho pouco."
+    </string>
+
+    <string name="cat_age_60_plus">
+        "Eu não envelheci... só virei uma versão premium de mim mesmo."
+    </string>
+
+
+    <!-- ===================== -->
+    <!-- 🐰 COELHO -->
+    <!-- ===================== -->
+
+    <string name="rabbit_age_1">
+        "Pequeno, curioso e pronto para roer tudo que encontrar!"
+    </string>
+
+    <string name="rabbit_age_2_10">
+        "Saltando pela casa como se fosse um atleta olímpico!"
+    </string>
+
+    <string name="rabbit_age_11_17">
+        "Eu não estou bagunçando... estou redecorando com estilo!"
+    </string>
+
+    <string name="rabbit_age_18_40">
+        "Agora sou tranquilo... mas ainda corro do nada sem motivo."
+    </string>
+
+    <string name="rabbit_age_41_59">
+        "Prefiro um cantinho quieto... mas ainda fico de olho em tudo."
+    </string>
+
+    <string name="rabbit_age_60_plus">
+        "Experiente, sábio... e ainda dono de todos os móveis roídos da casa."
+    </string>
+
+</resources>

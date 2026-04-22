@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Fundo -->
+    <color name="background">#4E3B31</color>
+
+    <!-- Texto -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#D7CCC8</color>
+    <color name="text_btn">#121111</color>
+
+
+    <!-- Botões -->
+    <color name="dog_color">#D2A679</color>
+    <color name="dog_color_dark">#B88E63</color>
+
+    <color name="cat_color">#E07A2F</color>
+    <color name="cat_color_dark">#C96522</color>
+
+    <color name="rabbit_color">#BDBDBD</color>
+    <color name="rabbit_color_dark">#9E9E9E</color>
+
+</resources>
