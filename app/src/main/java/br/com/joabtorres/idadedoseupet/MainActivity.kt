@@ -25,5 +25,19 @@ class MainActivity : AppCompatActivity() {
             intent.putExtra("PET", "dog")
             startActivity(intent)
         }
+
+        val btnCat = findViewById<Button>(R.id.btnCat);
+        btnCat.setOnClickListener {
+            val intent = Intent(this, PetAgeActivity::class.java)
+            intent.putExtra("PET", "cat")
+            startActivity(intent)
+        }
+
+        val btnRabbit = findViewById<Button>(R.id.btnRabbit);
+        btnRabbit.setOnClickListener {
+            val intent = Intent(this, PetAgeActivity::class.java)
+            intent.putExtra("PET", "Rabbit")
+            startActivity(intent)
+        }
     }
 }

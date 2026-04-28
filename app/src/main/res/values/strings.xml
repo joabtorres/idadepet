@@ -24,6 +24,7 @@
     <string name="input_dog">Informe a idade em anos caninos:</string>
     <string name="input_cat">Informe a idade em anos felinos:</string>
     <string name="input_rabbit">Informe a idade em anos leporídeos:</string>
+    <string name="age_human">Seu PET &lt;3,\npossui a idade humana de:</string>
 
     <!-- ===================== -->
     <!-- 🐶 CACHORRO -->
